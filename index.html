@@ -1,1 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gbloxia</title>
+
+<style>
+body{
+    background:#111;
+    color:white;
+    text-align:center;
+    font-family:Arial, sans-serif;
+    margin-top:100px;
+}
+button{
+    padding:10px 20px;
+    margin:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1 id="title">Welcome to Gbloxia!</h1>
+<p id="desc">My own game website</p>
+
+<button onclick="setLang('en')">English</button>
+<button onclick="setLang('ka')">ქართული</button>
+
+<script>
+function setLang(lang){
+    if(lang === 'en'){
+        document.getElementById("title").innerText = "Welcome to Gbloxia!";
+        document.getElementById("desc").innerText = "My own game website";
+    }
+    if(lang === 'ka'){
+        document.getElementById("title").innerText = "კეთილი იყოს თქვენი მობრძანება Gbloxia-ზე!";
+        document.getElementById("desc").innerText = "ჩემი საკუთარი თამაშების ვებგვერდი";
+    }
+}
+</script>
+
+</body>
+</html>
 
